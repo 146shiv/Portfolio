@@ -42,13 +42,26 @@ export const PROJECTS = [
         title: "ReviewBro.ai",
         description: "A Google review QR product: happy customers get an editable AI review draft, and lower ratings stay private. 800+ users and 20+ paid users.",
         tags: [
+            { name: "SaaS", color: "text-emerald-300 bg-emerald-500/10" },
             { name: "React", color: "text-indigo-300 bg-indigo-500/10" },
+            { name: "AI / Groq", color: "text-pink-300 bg-pink-500/10" },
             { name: "Node.js", color: "text-green-300 bg-green-500/10" },
-            { name: "Express", color: "text-yellow-300 bg-yellow-500/10" },
-            { name: "MongoDB", color: "text-blue-300 bg-blue-500/10" },
         ],
-        caseStudyLink: null,
+        caseStudyLink: "/reviewbo",
         liveDemoUrl: "https://reviewbro.ai",
+    },
+    {
+        id: 'ai-chatbot',
+        title: "Document Chatbot - AI RAG Assistant",
+        description: "A conversational RAG application powered by Llama-3 and Pinecone vector database. Upload PDFs and chat with your documents via real-time WebSocket streaming.",
+        tags: [
+            { name: "RAG", color: "text-violet-300 bg-violet-500/10" },
+            { name: "LLM", color: "text-pink-300 bg-pink-500/10" },
+            { name: "Pinecone", color: "text-blue-300 bg-blue-500/10" },
+            { name: "WebSocket", color: "text-yellow-300 bg-yellow-500/10" },
+        ],
+        caseStudyLink: "/ai-chatbot",
+        liveDemoUrl: "https://chatbot-zeta-flax-37.vercel.app/",
     },
     {
         id: 'profilex',
@@ -65,25 +78,11 @@ export const PROJECTS = [
         gradient: "from-indigo-900/40 to-slate-900",
         placeholderLabel: "ProfileX",
     },
-    {
-        id: 'saas-dashboard',
-        title: "SaaS Analytics Dashboard",
-        description: "A real-time analytics platform for SaaS businesses with dynamic charts, user management, and detailed reporting features.",
-        tags: [
-            { name: "React", color: "text-indigo-300 bg-indigo-500/10" },
-            { name: "Graphql", color: "text-pink-300 bg-pink-500/10" },
-            { name: "TypeScript", color: "text-blue-300 bg-blue-500/10" },
-        ],
-        caseStudyLink: "/project-details",
-        liveDemoUrl: null,
-        gradient: "from-slate-800/60 to-slate-900",
-        placeholderLabel: "SaaS Dashboard",
-    },
 ];
 
 export const SOCIAL_LINKS = [
     { name: 'LinkedIn', url: 'https://www.linkedin.com/in/shivendra-yadav-a48027284/', iconColor: 'text-blue-500', external: true },
     { name: 'GitHub', url: 'https://github.com/146shiv', iconColor: 'text-slate-200', external: true },
-    { name: 'Twitter', url: '#', iconColor: 'text-sky-400', external: true },
+    { name: 'Twitter', url: 'https://x.com/easyshiv432', iconColor: 'text-sky-400', external: true },
     { name: 'Email', url: 'mailto:shivendrayadav616@gmail.com', iconColor: 'text-red-500', external: false },
 ];
