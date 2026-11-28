@@ -8,7 +8,7 @@ import ProfileX from './pages/ProfileX';
 
 function App() {
   return (
-    <div className="flex flex-col min-h-screen">
+    <div className="flex min-h-screen flex-col bg-paper font-sans text-ink">
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />

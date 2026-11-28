@@ -1,7 +1,8 @@
 export const NAV_LINKS = [
-    { id: 'home', label: 'Home' },
-    { id: 'expertise', label: 'Expertise' },
-    { id: 'contact', label: 'Connect', isButton: true },
+    { id: 'about', label: 'About' },
+    { id: 'experience', label: 'Experience' },
+    { id: 'projects', label: 'Projects' },
+    { id: 'contact', label: 'Contact' },
 ];
 
 export const HERO_CONTENT = {
@@ -17,10 +18,12 @@ export const HERO_CONTENT = {
 export const EXPERTISE_CONTENT = {
     fullStack: {
         title: "Full Stack Development",
+        description: "Interfaces and APIs across React, Next.js, Node, Express, MongoDB, and PostgreSQL.",
         skills: ['React.js', 'Next.js', 'Node.js', 'Express', 'MongoDB', 'PostgreSQL'],
     },
     dsa: {
         title: "Algorithmic Problem Solving",
+        description: "500+ LeetCode and 1800+ CodeChef.",
         stats: [
             { value: "500+", label: "LeetCode" },
             { value: "1800+", label: "CodeChef" },
@@ -28,12 +31,25 @@ export const EXPERTISE_CONTENT = {
     },
     tools: {
         title: "Tools & Cloud Infrastructure",
+        description: "Git, Docker, AWS, CI/CD, and Linux for shipping and hosting.",
         skills: ['Git/GitHub', 'Docker', 'AWS (EC2, S3)', 'CI/CD', 'Linux'],
     }
 };
 
-// Add new projects here – they will show in the slider automatically
 export const PROJECTS = [
+    {
+        id: 'reviewbro',
+        title: "ReviewBro.ai",
+        description: "A Google review QR product: happy customers get an editable AI review draft, and lower ratings stay private. 800+ users and 20+ paid users.",
+        tags: [
+            { name: "React", color: "text-indigo-300 bg-indigo-500/10" },
+            { name: "Node.js", color: "text-green-300 bg-green-500/10" },
+            { name: "Express", color: "text-yellow-300 bg-yellow-500/10" },
+            { name: "MongoDB", color: "text-blue-300 bg-blue-500/10" },
+        ],
+        caseStudyLink: null,
+        liveDemoUrl: "https://reviewbro.ai",
+    },
     {
         id: 'profilex',
         title: "ProfileX - Smart Business Card",
